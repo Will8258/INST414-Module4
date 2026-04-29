@@ -1,0 +1,2 @@
+node_id,city,latitude,longitude,street_count,connected_streets,betweenness_centrality,closeness_centrality,degree_centrality,interpretation
+13265637012,"Washington, D.C., USA",38.9049,-77.016163,7,"New York Avenue Northwest, 4th Street Northwest, 3rd Street Tunnel",0.179975,0.026231,0.000692,Highest-traffic bottleneck in the network
